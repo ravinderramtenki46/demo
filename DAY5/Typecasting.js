@@ -1,0 +1,45 @@
+let a=10,b="20"
+console.log(a+b);
+console.log(a*b);
+console.log(b-a);
+console.log(b/a);
+console.log(b%a);
+console.log(a++);
+console.log(a);
+console.log(b--);
+console.log(b);
+
+//explicit//
+let x=10,y="20"
+console.log(x+Number(y));
+console.log(String(x)+Number(y));
+console.log(Boolean(x)+Number(y));
+console.log(Boolean(x)+y);
+console.log(x+y);
+console.log(y+Boolean(x));
+console.log(y+undefined);
+console.log(y*undefined);
+
+
+// let res=5*"2"+true+false+"20"
+// console.log(res);
+
+let res1=5%"20a"+Boolean("50")*80-60
+console.log(res1);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
